@@ -1,0 +1,75 @@
+# --- Python / bytecode ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# --- Packaging / build ---
+build/
+dist/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+*.egg-info/
+MANIFEST
+
+# --- Test / coverage artifacts ---
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Type checking / linters ---
+.mypy_cache/
+.dmypy.json
+.pyre/
+
+# --- Flask specific ---
+instance/
+.webassets-cache
+
+# --- IDE / editor files ---
+.vscode/
+*.code-workspace
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# --- macOS ---
+.DS_Store
+
+# --- Logs / local config ---
+*.log
+local_config.py
+
+# --- Project-generated images and JSON state ---
+photos/
+photos_bw/
+photos_vintage/
+photos_style/
+
+session_photos.json
+style_latest.json
+
+# --- Misc temporary files ---
+*.tmp
+*.swp
+*.bak
